@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RH Detective DB - Operação Abismo</title>
+    <link rel="stylesheet" href="jogonovo.css">
+</head>
+<body>
+    <div class="container">
+        <aside class="sidebar">
+            <div class="logo">
+                <h2>🔍 Sistema RH_ABISMO</h2>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="#">Dashboard</a></li>
+                    <li class="active"><a href="#">Tabela_Funcionários</a></li>
+                    <li><a href="#">Contratos_Serviços</a></li>
+                    <li><a href="#">Logs_Acesso_TI</a></li>
+                </ul>
+            </nav>
+        </aside>
+
+        <main class="main-content">
+            <header class="query-builder">
+                <div class="query-sentence">
+                    <span>Puxar</span>
+                    <select id="select-coluna">
+                        <option value="">-- Selecione uma informação oculta --</option>
+                        <option value="saida">Horário de Saída</option>
+                        <option value="horas_extras">Horas Extras Mês</option>
+                        <option value="nivel_acesso">Nível de Autorização</option>
+                        <option value="*">TODOS OS DADOS (*)</option>
+                    </select>
+                    <span>da tabela</span>
+                    <select id="select-tabela">
+                        <option value="funcionarios">Funcionários</option>
+                    </select>
+                </div>
+                <button id="btn-executar" class="btn-success">EXECUTAR CONSULTA</button>
+            </header>
+
+            <section class="table-container">
+                <div class="table-header">
+                    <h3>Resultados da Consulta (Padrão: Matrícula, Nome, Cargo)</h3>
+                </div>
+                <table id="data-table">
+                    <thead>
+                        <tr id="table-head-row">
+                            </tr>
+                    </thead>
+                    <tbody id="table-body">
+                        </tbody>
+                </table>
+            </section>
+        </main>
+    </div>
+    <script src="jogonovo.js"></script>
+</body>
+</html>
